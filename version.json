@@ -1,8 +1,8 @@
 {
-  "version": "0.46",
+  "version": "0.47",
   "date": "2026-12-08",
-  "fichier": "paquets/origami-light-fedora-0.46.tar.gz",
-  "taille": 476246,
-  "sha256": "4b7427a4e447259582a6fc80a3ad427f7832f8922afa2cf52cb5cd8fb6ed0a6a",
-  "nouveautes": "Les fenêtres secondaires (par exemple « Ajouter des projecteurs ») ne s'ouvrent plus vides à la deuxième ouverture."
+  "fichier": "paquets/origami-light-fedora-0.47.tar.gz",
+  "taille": 971372,
+  "sha256": "89ff204fd32c7132769decf26ceaed5b86d97f7e161ae0bae3f7e7a836e2811e",
+  "nouveautes": "Plus de 650 modèles de projecteurs libres (Open Fixture Library, licence MIT) dans la fenêtre Projecteurs et fiches, rangés par marque."
 }
