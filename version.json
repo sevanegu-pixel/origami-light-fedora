@@ -1,8 +1,8 @@
 {
-  "version": "0.47",
+  "version": "0.50",
   "date": "2026-12-08",
-  "fichier": "paquets/origami-light-fedora-0.47.tar.gz",
-  "taille": 971372,
-  "sha256": "89ff204fd32c7132769decf26ceaed5b86d97f7e161ae0bae3f7e7a836e2811e",
-  "nouveautes": "Plus de 650 modèles de projecteurs libres (Open Fixture Library, licence MIT) dans la fenêtre Projecteurs et fiches, rangés par marque."
+  "fichier": "paquets/origami-light-fedora-0.50.tar.gz",
+  "taille": 972501,
+  "sha256": "84dd63385bfa72633c1a5b7b4ae4e55a5e66079e89a19e5e6b6312a5d60fd32e",
+  "nouveautes": "Boîtier USB : les canaux 11 à 40 ne s'échangent plus (une couleur en 26 allumait la 16, un projecteur en 39 restait noir)."
 }
