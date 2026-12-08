@@ -1,8 +1,8 @@
 {
-  "version": "0.50",
+  "version": "0.51",
   "date": "2026-12-08",
-  "fichier": "paquets/origami-light-fedora-0.50.tar.gz",
-  "taille": 972501,
-  "sha256": "84dd63385bfa72633c1a5b7b4ae4e55a5e66079e89a19e5e6b6312a5d60fd32e",
-  "nouveautes": "Boîtier USB : les canaux 11 à 40 ne s'échangent plus (une couleur en 26 allumait la 16, un projecteur en 39 restait noir)."
+  "fichier": "paquets/origami-light-fedora-0.51.tar.gz",
+  "taille": 972962,
+  "sha256": "d7ec3b473ca2064c4fbbc6ea5788145f261a71d96682b40137c4814696167418",
+  "nouveautes": "Le fader d'intensité rouvre l'obturateur des projecteurs, comme sur le Mac 0.50."
 }
