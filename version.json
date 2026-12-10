@@ -1,8 +1,8 @@
 {
-  "version": "0.53",
-  "date": "2026-12-08",
-  "fichier": "paquets/origami-light-fedora-0.53.tar.gz",
-  "taille": 974690,
-  "sha256": "68abe3e999652a5f8f2dd9fa03a993f0986bbe5c875c5df52d018181b06ec6b5",
-  "nouveautes": "Submasters : un projecteur seul, n'importe quel canal, ou plusieurs canaux ensemble (comme le Mac 0.52)."
+  "version": "0.56",
+  "date": "2026-12-10",
+  "fichier": "paquets/origami-light-fedora-0.56.tar.gz",
+  "taille": 1014947,
+  "sha256": "9f8a172b64bce5a2e9fa805d581b05a514f68644cd2fb32e2f56225bf780b86e",
+  "nouveautes": "Correction d'un plantage à la fermeture ; journal des plantages ; Timeline pas à pas, fenêtre « Choisir les projecteurs », pad Akai hors du Direct, effets intégrés des projecteurs (comme le Mac 0.55)."
 }
